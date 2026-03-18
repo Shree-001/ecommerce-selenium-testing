@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="E-Commerce Automation Suite" parallel="methods" thread-count="2" verbose="1">
+    
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="Smoke Tests">
+        <groups>
+            <run><include name="smoke"/></run>
+        </groups>
+        <classes>
+            <class name="com.ecommerce.tests.LoginTest"/>
+            <class name="com.ecommerce.tests.RegisterTest"/>
+            <class name="com.ecommerce.tests.ProductSearchTest"/>
+            <class name="com.ecommerce.tests.CartTest"/>
+            <class name="com.ecommerce.tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+    <test name="Regression Tests">
+        <groups>
+            <run><include name="regression"/></run>
+        </groups>
+        <classes>
+            <class name="com.ecommerce.tests.LoginTest"/>
+            <class name="com.ecommerce.tests.RegisterTest"/>
+            <class name="com.ecommerce.tests.ProductSearchTest"/>
+            <class name="com.ecommerce.tests.CartTest"/>
+            <class name="com.ecommerce.tests.CheckoutTest"/>
+            <class name="com.ecommerce.tests.WishlistTest"/>
+        </classes>
+    </test>
+
+</suite>
